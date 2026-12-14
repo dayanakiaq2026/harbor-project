@@ -1,0 +1,31 @@
+### 1. Harbor Installation
+Installed Harbor using Docker Compose.
+
+### 2. Project and User Creation
+Created a Harbor project named `devops-project` and configured a user.
+
+### 3. Docker Image Push
+Pulled the Nginx image and pushed it to Harbor.
+
+```bash
+docker pull nginx
+docker tag nginx:latest 172.18.20.198/devops-project/nginx:v1
+docker push 172.18.20.198/devops-project/nginx:v1
+```
+
+### 4. Docker Image Pull
+Pulled the image from Harbor successfully.
+
+```bash
+docker pull 172.18.20.198/devops-project/nginx:v1
+```
+
+### 5. Verification
+Verified the image using:
+
+```bash
+docker images
+```
+
+## Result
+Successfully installed Harbor and completed Docker image push and pull operations.
